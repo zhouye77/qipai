@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: qipai-api
+    env: node
+    plan: free
+    buildCommand: node --check server.js
+    startCommand: node server.js
+    envVars:
+      - key: QIPAI_ADMIN
+        sync: false
+      - key: NODE_ENV
+        value: production

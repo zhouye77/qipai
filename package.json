@@ -1,0 +1,1 @@
+{"description":"棋牌合集兑换后端（测试版）","engines":{"node":">=18"},"main":"server.js","name":"qipai-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
